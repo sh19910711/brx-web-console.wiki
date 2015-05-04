@@ -1,9 +1,5 @@
 Welcome to the brx-web-console wiki!
 
-![with_context](https://camo.githubusercontent.com/c0b31caef13515d82f01dcc1cf864ae0e98a0b04/687474703a2f2f6661726d382e737461746963666c69636b722e636f6d2f373633382f31363739373032333932305f346466643339333234325f622e6a7067)
-
-![gif](https://farm8.staticflickr.com/7587/16428577544_5c0bb09a04_o.gif)
-
 # Basic Logic
 
 ```coffeescript
