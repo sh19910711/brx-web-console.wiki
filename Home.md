@@ -1,6 +1,6 @@
 Welcome to the brx-web-console wiki!
 
-# Basic Logic
+# ✅ Basic Logic
 
 ```coffeescript
 # first-step
