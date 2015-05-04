@@ -25,9 +25,9 @@ extension.get session_id # from the header
 extension.access.to context # of session - GET /repl_sessions/{session_id}/context
 ```
 
-# References
+# Reference
 
-## Informations
+## Information
 
 * [rails/web-console](https://github.com/rails/web-console)
 * [rails/web-console#121](https://github.com/rails/web-console/issues/121)
@@ -40,7 +40,7 @@ extension.access.to context # of session - GET /repl_sessions/{session_id}/conte
     - to fire callback
     - Doc: https://developer.chrome.com/extensions/webRequest#event-onHeadersReceived
 
-# Images
+# Image
 
 ![with_context](https://camo.githubusercontent.com/c0b31caef13515d82f01dcc1cf864ae0e98a0b04/687474703a2f2f6661726d382e737461746963666c69636b722e636f6d2f373633382f31363739373032333932305f346466643339333234325f622e6a7067)
 
