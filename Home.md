@@ -29,6 +29,8 @@ extension.access.to context # of session - GET /repl_sessions/{session_id}/conte
 
 ## Browser APIs
 
+* Misc
+  + [rails/web-console](https://github.com/rails/web-console)
 * Chrome
   + `chrome.webRequest.onHeadersReceived`
     - to get http response headers
