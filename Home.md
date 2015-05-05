@@ -37,6 +37,10 @@ extension.access.to context # of session - GET /repl_sessions/{session_id}/conte
   - basecamp: https://basecamp.com/1755757/projects/9160975
   - campfire: https://rails.campfirenow.com/room/211004
 
+## Security
+
+* CSP Reference: http://content-security-policy.com/
+
 ## Browser APIs
 
 * Chrome
