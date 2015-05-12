@@ -2,6 +2,8 @@ Welcome to the brx-web-console wiki!
 
 # ✅ Basic Logic
 
+by pseudo code:
+
 ```coffeescript
 # first-step
 browser.on_load -> # callback
