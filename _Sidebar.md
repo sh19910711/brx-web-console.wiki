@@ -1,2 +1,3 @@
-* [Home](Home)
-* [TODO](ToDO)
+[Home](Home)
+
+[TODO](ToDO)
