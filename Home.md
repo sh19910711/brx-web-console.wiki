@@ -33,12 +33,13 @@ extension.access.to context # of session - GET /repl_sessions/{session_id}/conte
 
 * web-console
   - [rails/web-console](https://github.com/rails/web-console)
-  - Related issue: [rails/web-console#121](https://github.com/rails/web-console/issues/121)
+  - Related issues
+    - [rails/web-console#121](https://github.com/rails/web-console/issues/121)
 * GSoC 2015
   - [proposal](https://github.com/sh19910711/google-summer-of-code-2015/blob/master/rails-web-console.md)
   - [google-melange.com](https://www.google-melange.com/gsoc/project/details/google/gsoc2015/sh19910711/5673385510043648)
-  - basecamp (private link): https://basecamp.com/1755757/projects/9160975
-  - campfire (private link): https://rails.campfirenow.com/room/211004
+  - [basecamp (private link)](https://basecamp.com/1755757/projects/9160975)
+  - [campfire (private link)](https://rails.campfirenow.com/room/211004)
 
 ## Security
 
