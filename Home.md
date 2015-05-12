@@ -1,6 +1,6 @@
 Welcome to the brx-web-console wiki!
 
-# ✅ Basic Logic
+# ✓ Basic Logic
 
 by pseudo code:
 
@@ -27,7 +27,7 @@ extension.get session_id # from the header
 extension.access.to context # of session - GET /repl_sessions/{session_id}/context
 ```
 
-# ✅ Reference
+# ✓ Reference
 
 ## Information
 
@@ -53,7 +53,7 @@ extension.access.to context # of session - GET /repl_sessions/{session_id}/conte
     - to fire callback
     - Doc: https://developer.chrome.com/extensions/webRequest#event-onHeadersReceived
 
-# ✅ Goal of Project
+# ✓ Goal of Project
 
 ![with_context](https://camo.githubusercontent.com/c0b31caef13515d82f01dcc1cf864ae0e98a0b04/687474703a2f2f6661726d382e737461746963666c69636b722e636f6d2f373633382f31363739373032333932305f346466643339333234325f622e6a7067)
 
