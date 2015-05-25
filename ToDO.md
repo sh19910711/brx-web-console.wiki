@@ -3,6 +3,7 @@
   - [ ] Firefox
   - [ ] Safari
 * [ ] Work the console in the browser extensions
-  - [ ] Clean-up templates
+  - [x] Clean-up templates
     - [PR #131](https://github.com/rails/web-console/pull/131)
+  - [ ] Support to work "&lt;script src="path/to/console.js"&gt;&lt;/script&gt;"
 * [ ] How to switch context by clicking stack trace link on error page
