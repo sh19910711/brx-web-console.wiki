@@ -8,3 +8,5 @@
   - [ ] Support to work "&lt;script src="path/to/console.js"&gt;&lt;/script&gt;"
 * [ ] How to switch context by clicking stack trace link on error page
 * [ ] How to do the integrated-tests for the browser extensions automatically
+* Extension Common
+  * [ ] How to check the version of Web Console
