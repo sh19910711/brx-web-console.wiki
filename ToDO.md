@@ -1,5 +1,6 @@
-* [ ] Test CSP
-  - [ ] Chrome
+* Test CSP
+  - Chrome
+    - [x] Send XHR to the local web app
   - [ ] Firefox
   - [ ] Safari
 * [ ] Test Extracting a custom HTTP header
@@ -14,3 +15,5 @@
 * [ ] How to do the integrated-tests for the browser extensions automatically
 * Extension Common
   * [ ] How to check the version of Web Console
+* Chrome Extension
+  * [ ] Optional permission
