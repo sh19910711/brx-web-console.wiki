@@ -14,7 +14,7 @@
       - [ ] GET
       - [ ] POST
       - [ ] PUT
-* [ ] Test Extracting a custom HTTP header
+* [ ] Extract a custom HTTP header
   - [ ] Chrome
   - [ ] Firefox
   - [ ] Safari
