@@ -1,8 +1,19 @@
 * Test CSP
   - Chrome
-    - [x] Send XHR to the local web app
-  - [ ] Firefox
-  - [ ] Safari
+    - Send XHR to the local web app
+      - [x] GET
+      - [ ] POST
+      - [ ] PUT
+  - Firefox
+    - Send XHR to the local web app
+      - [x] GET
+      - [ ] POST
+      - [ ] PUT
+  - Safari
+    - Send XHR to the local web app
+      - [ ] GET
+      - [ ] POST
+      - [ ] PUT
 * [ ] Test Extracting a custom HTTP header
   - [ ] Chrome
   - [ ] Firefox
