@@ -1,7 +1,3 @@
-* [ ] Extract a custom HTTP header
-  - [ ] Chrome
-  - [ ] Firefox
-  - [ ] Safari
 * Web Console
   * [ ] Work the console in the browser extensions
     - [x] Clean-up templates
@@ -28,5 +24,9 @@
         - [ ] GET
         - [ ] POST
         - [ ] PUT
+  * [ ] Extract a custom HTTP header
+    - [ ] Chrome
+    - [ ] Firefox
+    - [ ] Safari
 * Chrome Extension
   * [ ] Optional permission
