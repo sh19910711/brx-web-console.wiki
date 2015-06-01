@@ -9,7 +9,7 @@
     - [-] Support to work "&lt;script src="path/to/console.js"&gt;&lt;/script&gt;"
 * Web Console and Browser Extension
   * [ ] How to switch context by clicking stack trace link on error page
-* Extension Common
+* Browser Extension Common
   * [ ] How to do the integrated-tests for the browser extensions automatically
   * [ ] How to check the version of Web Console
   * Test CSP
