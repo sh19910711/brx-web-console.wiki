@@ -3,6 +3,7 @@
     - [x] Clean-up templates
       - [PR #131](https://github.com/rails/web-console/pull/131)
     - [-] Support to work "&lt;script src="path/to/console.js"&gt;&lt;/script&gt;"
+  * [ ] Add unit-tests for template scripts
 * Web Console and Browser Extension
   * [ ] How to switch context by clicking stack trace link on error page
 * Browser Extension Common
