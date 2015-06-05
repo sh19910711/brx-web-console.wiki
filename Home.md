@@ -52,6 +52,8 @@ extension.access.to context # of session - GET /repl_sessions/{session_id}/conte
     - to get http response headers
     - to fire callback
     - Doc: https://developer.chrome.com/extensions/webRequest#event-onHeadersReceived
+  + `chrome.permissions`
+    - https://developer.chrome.com/extensions/permissions
 
 # ✓ Goal of Project
 
