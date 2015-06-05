@@ -54,6 +54,7 @@ extension.access.to context # of session - GET /repl_sessions/{session_id}/conte
     - Doc: https://developer.chrome.com/extensions/webRequest#event-onHeadersReceived
   + `chrome.permissions`
     - https://developer.chrome.com/extensions/permissions
+    - `chrome.permissions.request()`
 
 # ✓ Goal of Project
 
