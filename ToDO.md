@@ -29,7 +29,7 @@
   * [ ] Extract a custom HTTP header
     - repo: https://github.com/sh19910711/test-capture-http-header-from-brx
     - [x] Chrome
-      - Need to use `webRequest` in permission
+      - Need to use `webRequest` in permissions
     - [ ] Firefox
     - [ ] Safari
 * Chrome Extension
