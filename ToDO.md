@@ -19,6 +19,7 @@
         - [ ] PUT
     - Firefox
       - Send XHR to the local web app
+        - It works well without any settings
         - [x] GET
         - [x] POST
         - [ ] PUT
