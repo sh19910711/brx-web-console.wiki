@@ -9,7 +9,8 @@
 * Browser Extension Common
   * [ ] How to do the integrated-tests for the browser extensions automatically
   * [ ] How to check the version of Web Console
-  * Test CSP
+  * ~~Test CSP~~ Test XHR and CORS
+    - repo: https://github.com/sh19910711/test-csp
     - Chrome
       - Send XHR to the local web app
         - [x] GET
