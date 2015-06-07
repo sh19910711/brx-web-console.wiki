@@ -37,3 +37,5 @@
     - [ ] Safari
 * Chrome Extension
   * [ ] Optional permission
+* Safari Extension
+  * [ ] Install Windows Safari on Linux
