@@ -63,6 +63,8 @@ extension.access.to context # of session - GET /repl_sessions/{session_id}/conte
     - https://dev.mozilla.jp/addon-sdk-docs/dev-guide/index.html
   + API: `dev_panel`
     - https://developer.mozilla.org/en-US/Add-ons/SDK/Low-Level_APIs/dev_panel
+  + "Firefox SDK monitoring http response - Stack Overflow"
+    - http://stackoverflow.com/questions/29405476/firefox-sdk-monitoring-http-response
 * Safari
   + About Safari Extensions
     - https://developer.apple.com/library/safari/documentation/Tools/Conceptual/SafariExtensionGuide/Introduction/Introduction.html
