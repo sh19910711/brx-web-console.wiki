@@ -27,12 +27,6 @@ extension.get session_id # from the header
 extension.access.to context # of session - GET /repl_sessions/{session_id}/context
 ```
 
-# ✓ Goal of Project
-
-![with_context](https://camo.githubusercontent.com/c0b31caef13515d82f01dcc1cf864ae0e98a0b04/687474703a2f2f6661726d382e737461746963666c69636b722e636f6d2f373633382f31363739373032333932305f346466643339333234325f622e6a7067)
-
-![gif](https://farm8.staticflickr.com/7587/16428577544_5c0bb09a04_o.gif)
-
 # ✓ References
 
 ## Project Information
@@ -69,3 +63,9 @@ extension.access.to context # of session - GET /repl_sessions/{session_id}/conte
 * Safari
   + About Safari Extensions
     - https://developer.apple.com/library/safari/documentation/Tools/Conceptual/SafariExtensionGuide/Introduction/Introduction.html
+
+# ✓ Goal of Project
+
+![with_context](https://camo.githubusercontent.com/c0b31caef13515d82f01dcc1cf864ae0e98a0b04/687474703a2f2f6661726d382e737461746963666c69636b722e636f6d2f373633382f31363739373032333932305f346466643339333234325f622e6a7067)
+
+![gif](https://farm8.staticflickr.com/7587/16428577544_5c0bb09a04_o.gif)
