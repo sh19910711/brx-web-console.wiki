@@ -13,6 +13,7 @@
     - repo: https://github.com/sh19910711/test-csp
     - Chrome
       - Send XHR to the local web app
+        - We need to add `permissions` or `optional_permissions` to the `manifest.json`
         - [x] GET
         - [x] POST
         - [ ] PUT
