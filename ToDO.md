@@ -27,6 +27,7 @@
         - [ ] POST
         - [ ] PUT
   * [ ] Extract a custom HTTP header
+    - repo: https://github.com/sh19910711/test-capture-http-header-from-brx
     - [x] Chrome
     - [ ] Firefox
     - [ ] Safari
