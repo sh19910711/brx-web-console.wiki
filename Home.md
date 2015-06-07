@@ -31,6 +31,7 @@ extension.access.to context # of session - GET /repl_sessions/{session_id}/conte
 
 ## Project Information
 
+* blog: http://brx-web-console.blogspot.jp/
 * web-console
   - [rails/web-console](https://github.com/rails/web-console)
   - Related issues
