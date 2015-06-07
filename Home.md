@@ -27,9 +27,9 @@ extension.get session_id # from the header
 extension.access.to context # of session - GET /repl_sessions/{session_id}/context
 ```
 
-# ✓ Reference
+# ✓ References
 
-## Information
+## Project Information
 
 * web-console
   - [rails/web-console](https://github.com/rails/web-console)
@@ -41,13 +41,15 @@ extension.access.to context # of session - GET /repl_sessions/{session_id}/conte
   - [basecamp (private link)](https://basecamp.com/1755757/projects/9160975)
   - [campfire (private link)](https://rails.campfirenow.com/room/211004)
 
-## Security
+## Security Information
 
 * CSP Reference: http://content-security-policy.com/
 
 ## Browser APIs
 
 * Chrome
+  + What are extensions?
+    - https://developer.chrome.com/extensions
   + `chrome.webRequest.onHeadersReceived`
     - to get http response headers
     - to fire callback
