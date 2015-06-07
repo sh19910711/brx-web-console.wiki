@@ -60,7 +60,7 @@ extension.access.to context # of session - GET /repl_sessions/{session_id}/conte
     - `chrome.permissions.request()`
 * Firefox
   + Addon SDK Docs
-    - https://dev.mozilla.jp/addon-sdk-docs/dev-guide/index.html
+    - https://developer.mozilla.org/en-US/Add-ons/SDK
   + API: `dev_panel`
     - https://developer.mozilla.org/en-US/Add-ons/SDK/Low-Level_APIs/dev_panel
   + "Firefox SDK monitoring http response - Stack Overflow"
