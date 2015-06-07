@@ -26,7 +26,7 @@
         - [ ] POST
         - [ ] PUT
   * [ ] Extract a custom HTTP header
-    - [ ] Chrome
+    - [x] Chrome
     - [ ] Firefox
     - [ ] Safari
 * Chrome Extension
