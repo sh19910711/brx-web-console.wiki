@@ -58,6 +58,9 @@ extension.access.to context # of session - GET /repl_sessions/{session_id}/conte
 * Firefox
   + Addon SDK Docs
     - https://dev.mozilla.jp/addon-sdk-docs/dev-guide/index.html
+* Safari
+  + About Safari Extensions
+    - https://developer.apple.com/library/safari/documentation/Tools/Conceptual/SafariExtensionGuide/Introduction/Introduction.html
 
 # ✓ Goal of Project
 
