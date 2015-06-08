@@ -35,6 +35,13 @@
       - Use `chrome.webRequest.onHeadersReceived.addListener` api with the `responseHeaders` option
     - [x] Firefox
     - [ ] Safari
+  * Test Developer Tools
+    - [x] Chrome
+      - Set a html path to the `devtools_page` in `manifest.json` (as entry point)
+      - Use `chrome.devtools.panels.create` API
+    - [x] Firefox
+      - Use `require('dev/panel').Panel`
+      - And also use `require('dev/toolbox').Tool`
 * Chrome Extension
   * [ ] Optional permission
 * Safari Extension
