@@ -58,6 +58,8 @@ extension.access.to context # of session - GET /repl_sessions/{session_id}/conte
   + `chrome.permissions`
     - https://developer.chrome.com/extensions/permissions
     - `chrome.permissions.request()`
+  + `chrome.devtools`
+    - https://developer.chrome.com/extensions/devtools
 * Firefox
   + Addon SDK Docs
     - https://developer.mozilla.org/en-US/Add-ons/SDK
