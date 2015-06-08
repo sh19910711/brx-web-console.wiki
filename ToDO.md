@@ -43,6 +43,7 @@
     - [x] Firefox
       - Use `require('dev/panel').Panel`
       - And also use `require('dev/toolbox').Tool`
+    - [ ] Safari
 * Chrome Extension
   * [ ] Optional permission
 * Safari Extension
