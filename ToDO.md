@@ -34,6 +34,7 @@
       - Set `webRequest` in permissions
       - Use `chrome.webRequest.onHeadersReceived.addListener` api with the `responseHeaders` option
     - [x] Firefox
+      - See here: http://brx-web-console.blogspot.jp/2015/06/extract-http-response-headers-2.html
     - [ ] Safari
   * Test Developer Tools
     - [x] Chrome
