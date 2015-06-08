@@ -33,7 +33,7 @@
     - [x] Chrome
       - Set `webRequest` in permissions
       - Use `chrome.webRequest.onHeadersReceived.addListener` api with the `responseHeaders` option
-    - [ ] Firefox
+    - [x] Firefox
     - [ ] Safari
 * Chrome Extension
   * [ ] Optional permission
